@@ -18,19 +18,26 @@ export interface SplatConfig {
  */
 export const SPLATS: SplatConfig[] = [
   {
-    id: "workout-room",
-    url: "/workout_room_no_sh.spz",
+    id: "hallway_workout_room",
+    url: "/hallway_workout_room.spz",
     position: [0, 0.75, 0],
     rotation: [Math.PI, 0, 0],
     scale: [1.3, 1.3, 1.3],
   },
-  {
-    id: "hallway",
-    url: "/hallway.spz",
-    position: [10, 0.75, 0], // Connected to workout room (adjust as needed)
-    rotation: [Math.PI, 0, 0],
-    scale: [1, 1, 1],
-  },
+  // {
+  //   id: "workout-room",
+  //   url: "/workout_room_no_sh.spz",
+  //   position: [0, 0.75, 0],
+  //   rotation: [Math.PI, 0, 0],
+  //   scale: [1.3, 1.3, 1.3],
+  // },
+  // {
+  //   id: "hallway",
+  //   url: "/hallway.spz",
+  //   position: [-3.0, 0.75, 0], // Connected to workout room (adjust as needed)
+  //   rotation: [Math.PI, 0, 0],
+  //   scale: [1, 1, 1],
+  // },
   // Add 5 more splats here following the same pattern!
   // {
   //   id: "your-splat-name",
