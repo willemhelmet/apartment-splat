@@ -8,7 +8,7 @@ function App() {
 
   return (
     <div className="flex h-screen w-screen">
-      <Canvas gl={{ antialias: false }}>
+      <Canvas gl={{ antialias: false, pixelRatio: 1 }}>
         <Scene />
       </Canvas>
 

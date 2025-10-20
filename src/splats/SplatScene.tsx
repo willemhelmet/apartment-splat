@@ -14,7 +14,10 @@ export function SplatScene({ config }: SplatSceneProps) {
   const splatRef = useRef<SparkSplatMesh>(null);
 
   const sparkRendererArgs = useMemo(() => {
-    return { renderer };
+    return {
+      renderer,
+      maxStdDev: Math.sqrt(5), // Performance optimization: reduce Gaussian fall-off
+    };
   }, [renderer]);
 
   const splatMeshArgs = useMemo(
