@@ -17,13 +17,13 @@ export interface SplatConfig {
  * - scale: [x, y, z] scale factors
  */
 export const SPLATS: SplatConfig[] = [
-  {
-    id: "hallway_workout_room",
-    url: "/hallway_workout_room.spz",
-    position: [0, 0.75, 0],
-    rotation: [Math.PI, 0, 0],
-    scale: [1.3, 1.3, 1.3],
-  },
+  // {
+  //   id: "hallway_workout_room",
+  //   url: "/hallway_workout_room.spz",
+  //   position: [0, 0.75, 0],
+  //   rotation: [Math.PI, 0, 0],
+  //   scale: [1.3, 1.3, 1.3],
+  // },
   // {
   //   id: "workout-room",
   //   url: "/workout_room_no_sh.spz",
@@ -38,12 +38,11 @@ export const SPLATS: SplatConfig[] = [
   //   rotation: [Math.PI, 0, 0],
   //   scale: [1, 1, 1],
   // },
-  // Add 5 more splats here following the same pattern!
-  // {
-  //   id: "your-splat-name",
-  //   url: "/your-splat-file.spz",
-  //   position: [0, 0, 0],
-  //   rotation: [Math.PI, 0, 0],
-  //   scale: [1, 1, 1],
-  // },
+  {
+    id: "794",
+    url: "/794.spz",
+    position: [0, 0.75, 0],
+    rotation: [Math.PI, 0, 0],
+    scale: [1, 1, 1],
+  },
 ];
