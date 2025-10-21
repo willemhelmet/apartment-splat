@@ -11,11 +11,11 @@ export function SplatScene({ config }: SplatSceneProps) {
   const splatRef = useRef<SparkSplatMesh>(null);
 
   const splatMeshArgs = useMemo(
-    () =>
-      ({
-        url: config.url,
-      }) as const,
-    [config.url],
+    () => ({
+      url: config.url,
+      ...(config.fileType && { fileType: config.fileType }),
+    }),
+    [config.url, config.fileType],
   );
 
   return (
