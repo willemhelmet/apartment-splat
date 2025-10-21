@@ -6,7 +6,6 @@ import { SplatScene } from "./SplatScene";
 
 export function SplatGroup() {
   const renderer = useThree((state) => state.gl);
-
   const sparkRendererArgs = useMemo(() => {
     return {
       renderer,

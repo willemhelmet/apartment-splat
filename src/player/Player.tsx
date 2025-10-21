@@ -8,13 +8,18 @@ export const Player = forwardRef<BVHEcctrlApi, EcctrlProps>((props, ref) => {
     { name: "backward", keys: ["ArrowDown", "KeyS"] },
     { name: "leftward", keys: ["ArrowLeft", "KeyA"] },
     { name: "rightward", keys: ["ArrowRight", "KeyD"] },
-    { name: "jump", keys: ["Space"] },
+    // { name: "jump", keys: ["Space"] },
     { name: "run", keys: ["Shift"] },
   ];
   return (
     <>
       <KeyboardControls map={keyboardMap}>
-        <BVHEcctrl ref={ref} {...props}></BVHEcctrl>
+        <BVHEcctrl
+          ref={ref}
+          maxWalkSpeed={1}
+          maxRunSpeed={3}
+          {...props}
+        ></BVHEcctrl>
       </KeyboardControls>
     </>
   );
