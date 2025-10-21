@@ -3,7 +3,7 @@ import type { BVHEcctrlApi } from "bvhecctrl";
 
 import { FPSCamera } from "./camera/FPSCamera";
 import { Player } from "./player/Player";
-import { Floor } from "./environment/Floor";
+import { Colliders } from "./environment/Colliders";
 import { SplatGroup } from "./splats/SplatGroup";
 
 export const Scene = () => {
@@ -12,8 +12,8 @@ export const Scene = () => {
   return (
     <>
       <FPSCamera playerRef={playerRef} />
-      <Player ref={playerRef} debug={false} position={[0, 1, 0]} />
-      <Floor />
+      <Player ref={playerRef} debug={true} position={[0, 1, 0]} />
+      <Colliders />
       <SplatGroup />
     </>
   );
