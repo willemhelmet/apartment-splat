@@ -23,7 +23,7 @@ export interface SplatConfig {
 export const SPLATS: SplatConfig[] = [
   {
     id: "794",
-    url: "/794.spz",
+    url: `${import.meta.env.BASE_URL}794.spz`,
     fileType: SplatFileType.SPZ, // Try without fileType - Spark may auto-detect
     position: [0, 0.75, 0],
     rotation: [Math.PI, 0, 0],
