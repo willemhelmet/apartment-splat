@@ -1,5 +1,5 @@
 import { Canvas } from "@react-three/fiber";
-import { Stats } from "@react-three/drei";
+import { Loader, Stats } from "@react-three/drei";
 import { Scene } from "./Scene.tsx";
 import { Joystick } from "bvhecctrl";
 import { useWindowSize } from "./hooks/useWindowSize";
@@ -13,6 +13,7 @@ function App() {
         <Scene />
       </Canvas>
 
+      <Loader />
       {/* Mobile touch controls - only show on small screens */}
       {isMobile && <Joystick />}
       <Stats />
