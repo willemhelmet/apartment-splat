@@ -40,13 +40,13 @@ export function Colliders() {
           visible={false}
         />
         <Box
-          position={[2.900000000000001, 2, 1.8]}
+          position={[2.9, 2, 1.8]}
           rotation={[0, Math.PI * 0.5, 0]}
           scale={[1, 2, 0.1]}
           visible={false}
         />
         <Box
-          position={[2.4, 2, 2.300000000000001]}
+          position={[2.4, 2, 2.3]}
           rotation={[0, 0, 0]}
           scale={[0.9, 2, 0.1]}
           visible={false}
@@ -58,45 +58,45 @@ export function Colliders() {
           visible={false}
         />
         <Box
-          position={[1.2000000000000002, 2, 3.0000000000000018]}
+          position={[1.2, 2, 3]}
           rotation={[0, 0, 0]}
-          scale={[1.4000000000000004, 2, 0.1]}
+          scale={[1.4, 2, 0.1]}
           visible={false}
         />
         <Box
-          position={[0.5000000000000001, 2, 2.6]}
+          position={[0.5, 2, 2.6]}
           rotation={[0, Math.PI * 0.5, 0]}
           scale={[1.7, 2, 0.1]}
           visible={false}
         />
         <Box
-          position={[0, 2, 3.500000000000002]}
+          position={[0, 2, 3.5]}
           rotation={[0, 0, 0]}
           scale={[1, 2, 0.1]}
           visible={false}
         />
         <Box
-          position={[0.20000000000000015, 2, -7.499999999999993]}
+          position={[0.2, 2, -7.5]}
           rotation={[0, 0, 0]}
-          scale={[1.2000000000000002, 2, 0.1]}
+          scale={[1.2, 2, 0.1]}
           visible={false}
         />
         <Box
-          position={[2.700000000000001, 2, -7.5]}
+          position={[2.7, 2, -7.5]}
           rotation={[0, 0, 0]}
-          scale={[1.4000000000000004, 2, 0.1]}
+          scale={[1.4, 2, 0.1]}
           visible={false}
         />
         <Box
-          position={[3.8000000000000016, 2, -4.300000000000001]}
+          position={[3.8, 2, -4.3]}
           rotation={[0, Math.PI * 0.5, 0]}
           scale={[7, 2, 0.1]}
           visible={false}
         />
         <Box
-          position={[0.5000000000000001, 2, -2.3000000000000003]}
+          position={[0.5, 2, -2.3]}
           rotation={[0, Math.PI * 0.5, 0]}
-          scale={[2.200000000000001, 2, 0.1]}
+          scale={[2.2, 2, 0.1]}
           visible={false}
         />
         <Box
@@ -106,9 +106,9 @@ export function Colliders() {
           visible={false}
         />
         <Box
-          position={[2.2000000000000006, 2, -3.1000000000001102]}
+          position={[2.2, 2, -3.1]}
           rotation={[0, 0, 0]}
-          scale={[3.6000000000000023, 2, 0.9999999999999999]}
+          scale={[3.6, 2, 1]}
           visible={false}
         />
       </StaticCollider>

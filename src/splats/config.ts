@@ -21,31 +21,10 @@ export interface SplatConfig {
  * - scale: [x, y, z] scale factors
  */
 export const SPLATS: SplatConfig[] = [
-  // {
-  //   id: "hallway_workout_room",
-  //   url: "/hallway_workout_room.spz",
-  //   position: [0, 0.75, 0],
-  //   rotation: [Math.PI, 0, 0],
-  //   scale: [1.3, 1.3, 1.3],
-  // },
-  // {
-  //   id: "workout-room",
-  //   url: "/workout_room_no_sh.spz",
-  //   position: [0, 0.75, 0],
-  //   rotation: [Math.PI, 0, 0],
-  //   scale: [1.3, 1.3, 1.3],
-  // },
-  // {
-  //   id: "hallway",
-  //   url: "/hallway.spz",
-  //   position: [-3.0, 0.75, 0], // Connected to workout room (adjust as needed)
-  //   rotation: [Math.PI, 0, 0],
-  //   scale: [1, 1, 1],
-  // },
   {
     id: "794",
     url: "/794.spz",
-    fileType: SplatFileType.SPZ,
+    fileType: SplatFileType.SPZ, // Try without fileType - Spark may auto-detect
     position: [0, 0.75, 0],
     rotation: [Math.PI, 0, 0],
     scale: [1, 1, 1],

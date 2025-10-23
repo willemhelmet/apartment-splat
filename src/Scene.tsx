@@ -12,7 +12,7 @@ export const Scene = () => {
   return (
     <>
       <FPSCamera playerRef={playerRef} />
-      <Player ref={playerRef} debug={true} position={[0, 1, 0]} />
+      <Player ref={playerRef} debug={false} position={[0, 1, 0]} />
       <Colliders />
       <SplatGroup />
     </>

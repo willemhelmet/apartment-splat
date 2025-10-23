@@ -1,6 +1,5 @@
-import { useMemo, useRef } from "react";
+import { useMemo } from "react";
 import { SplatMesh } from "../components/spark/SplatMesh";
-import type { SplatMesh as SparkSplatMesh } from "@sparkjsdev/spark";
 import type { SplatConfig } from "./config";
 
 interface SplatSceneProps {
@@ -8,8 +7,6 @@ interface SplatSceneProps {
 }
 
 export function SplatScene({ config }: SplatSceneProps) {
-  const splatRef = useRef<SparkSplatMesh>(null);
-
   const splatMeshArgs = useMemo(
     () => ({
       url: config.url,
@@ -24,7 +21,7 @@ export function SplatScene({ config }: SplatSceneProps) {
       rotation={config.rotation}
       scale={config.scale}
     >
-      <SplatMesh ref={splatRef} args={[splatMeshArgs]} />
+      <SplatMesh args={[splatMeshArgs]} />
     </group>
   );
 }
