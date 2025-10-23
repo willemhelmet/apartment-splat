@@ -6,33 +6,28 @@ import { useCameraFollow } from "./useCameraFollow";
 interface FPSCameraProps {
   playerRef: React.MutableRefObject<BVHEcctrlApi | null>;
   eyeHeight?: number;
+  enablePointerLock?: boolean;
 }
 
-export function FPSCamera({ playerRef, eyeHeight = 1.6 }: FPSCameraProps) {
+export function FPSCamera({
+  playerRef,
+  eyeHeight = 1.6,
+  enablePointerLock = false,
+}: FPSCameraProps) {
   const cameraRef = useRef<CameraControls>(null);
 
-  // Initialize FPS camera setup on first user interaction
+  // Enable pointer lock when switching to FPS mode
   useEffect(() => {
-    const handleFirstClick = () => {
-      if (cameraRef.current) {
-        // Enable pointer lock for FPS mouse look
-        cameraRef.current.lockPointer();
+    if (enablePointerLock && cameraRef.current) {
+      // Enable pointer lock for FPS mouse look
+      cameraRef.current.lockPointer();
 
-        // Set camera to very close distance for first-person view
-        // This zooms the camera in to ~0.01 units from the player
-        if (cameraRef.current.distance > 0.1) {
-          cameraRef.current.dolly(cameraRef.current.distance - 0.02, false);
-        }
+      // Set camera to very close distance for first-person view
+      if (cameraRef.current.distance > 0.1) {
+        cameraRef.current.dolly(cameraRef.current.distance - 0.02, false);
       }
-    };
-
-    // Listen for any click to enable pointer lock
-    window.addEventListener("click", handleFirstClick, { once: true });
-
-    return () => {
-      window.removeEventListener("click", handleFirstClick);
-    };
-  }, []);
+    }
+  }, [enablePointerLock]);
 
   // Follow player at eye level
   useCameraFollow({ cameraRef, playerRef, eyeHeight });
