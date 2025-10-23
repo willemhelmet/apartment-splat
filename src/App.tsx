@@ -22,7 +22,7 @@ function App() {
 
   return (
     <div className="flex h-screen w-screen">
-      <Canvas gl={{ antialias: false, pixelRatio: 1 }}>
+      <Canvas gl={{ antialias: false }} dpr={1}>
         <Scene cameraMode={cameraMode} />
       </Canvas>
 
